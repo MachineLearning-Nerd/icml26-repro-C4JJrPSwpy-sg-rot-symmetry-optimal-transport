@@ -1,0 +1,233 @@
+{
+  "paper": "C4JJrPSwpy",
+  "groups": [
+    {
+      "group": "Z",
+      "group_order": 7,
+      "orbits": 3,
+      "points": 21,
+      "orbit_recovery": {
+        "row_partition_exact": true,
+        "column_partition_exact": true,
+        "row_orbits": 3,
+        "column_orbits": 3,
+        "block_rows_are_permutations": true
+      },
+      "lot": {
+        "full_objective": 0.6484498482275659,
+        "reduced_objective": 0.6484498482275658,
+        "objective_abs_error": 1.1102230246251565e-16,
+        "row_marginal_max_error": 0.0,
+        "column_marginal_max_error": 2.0816681711721685e-17,
+        "full_solver_seconds": 0.004675959004089236,
+        "reduced_solver_seconds": 0.00027595506981015205
+      },
+      "erot": {
+        "full_objective": 0.13989661866181857,
+        "reduced_objective": 0.13989661866183067,
+        "objective_abs_error": 1.2101430968414206e-14,
+        "plan_fro_error": 1.2263083648604642e-14,
+        "row_marginal_max_error": 1.4155343563970746e-15,
+        "column_marginal_max_error": 6.938893903907228e-18,
+        "full_iterations": 20,
+        "full_solver_seconds": 0.00021092593669891357,
+        "reduced_solver_seconds": 0.0002957461401820183
+      },
+      "complexity": {
+        "full_solver_variables": 441,
+        "reduced_solver_variables": 9,
+        "variable_reduction_factor": 49.0
+      }
+    },
+    {
+      "group": "D",
+      "group_order": 8,
+      "orbits": 3,
+      "points": 24,
+      "orbit_recovery": {
+        "row_partition_exact": true,
+        "column_partition_exact": true,
+        "row_orbits": 3,
+        "column_orbits": 3,
+        "block_rows_are_permutations": true
+      },
+      "lot": {
+        "full_objective": 0.8829686468893965,
+        "reduced_objective": 0.8829686468893965,
+        "objective_abs_error": 0.0,
+        "row_marginal_max_error": 0.0,
+        "column_marginal_max_error": 6.938893903907228e-18,
+        "full_solver_seconds": 0.004761851858347654,
+        "reduced_solver_seconds": 0.00020691892132163048
+      },
+      "erot": {
+        "full_objective": 0.37656552420691125,
+        "reduced_objective": 0.37656552420691136,
+        "objective_abs_error": 1.1102230246251565e-16,
+        "plan_fro_error": 4.2981845148223425e-17,
+        "row_marginal_max_error": 1.3877787807814457e-17,
+        "column_marginal_max_error": 2.7755575615628914e-17,
+        "full_iterations": 20,
+        "full_solver_seconds": 0.0001871159765869379,
+        "reduced_solver_seconds": 0.00030633481219410896
+      },
+      "complexity": {
+        "full_solver_variables": 576,
+        "reduced_solver_variables": 9,
+        "variable_reduction_factor": 64.0
+      }
+    },
+    {
+      "group": "T",
+      "group_order": 12,
+      "orbits": 3,
+      "points": 36,
+      "orbit_recovery": {
+        "row_partition_exact": true,
+        "column_partition_exact": true,
+        "row_orbits": 3,
+        "column_orbits": 3,
+        "block_rows_are_permutations": true
+      },
+      "lot": {
+        "full_objective": 0.6265836182040894,
+        "reduced_objective": 0.6265836182040896,
+        "objective_abs_error": 2.220446049250313e-16,
+        "row_marginal_max_error": 0.0,
+        "column_marginal_max_error": 1.3877787807814457e-17,
+        "full_solver_seconds": 0.01025503408163786,
+        "reduced_solver_seconds": 0.00024211988784372807
+      },
+      "erot": {
+        "full_objective": 0.12075778313531804,
+        "reduced_objective": 0.12075778313535734,
+        "objective_abs_error": 3.930189507173054e-14,
+        "plan_fro_error": 2.323188247580494e-14,
+        "row_marginal_max_error": 1.2836953722228372e-16,
+        "column_marginal_max_error": 1.3877787807814457e-17,
+        "full_iterations": 70,
+        "full_solver_seconds": 0.0006782410200685263,
+        "reduced_solver_seconds": 0.0006234310567378998
+      },
+      "complexity": {
+        "full_solver_variables": 1296,
+        "reduced_solver_variables": 9,
+        "variable_reduction_factor": 144.0
+      }
+    },
+    {
+      "group": "O",
+      "group_order": 24,
+      "orbits": 3,
+      "points": 72,
+      "orbit_recovery": {
+        "row_partition_exact": true,
+        "column_partition_exact": true,
+        "row_orbits": 3,
+        "column_orbits": 3,
+        "block_rows_are_permutations": true
+      },
+      "lot": {
+        "full_objective": 0.7925007176002339,
+        "reduced_objective": 0.7925007176002339,
+        "objective_abs_error": 0.0,
+        "row_marginal_max_error": 1.734723475976807e-18,
+        "column_marginal_max_error": 3.469446951953614e-18,
+        "full_solver_seconds": 0.029113295953720808,
+        "reduced_solver_seconds": 0.000576079823076725
+      },
+      "erot": {
+        "full_objective": 0.16750349631197026,
+        "reduced_objective": 0.16750349631197048,
+        "objective_abs_error": 2.220446049250313e-16,
+        "plan_fro_error": 1.5175793052697363e-16,
+        "row_marginal_max_error": 3.469446951953614e-18,
+        "column_marginal_max_error": 1.3877787807814457e-17,
+        "full_iterations": 20,
+        "full_solver_seconds": 0.0002990069333463907,
+        "reduced_solver_seconds": 0.00031708995811641216
+      },
+      "complexity": {
+        "full_solver_variables": 5184,
+        "reduced_solver_variables": 9,
+        "variable_reduction_factor": 576.0
+      }
+    },
+    {
+      "group": "I",
+      "group_order": 60,
+      "orbits": 3,
+      "points": 180,
+      "orbit_recovery": {
+        "row_partition_exact": true,
+        "column_partition_exact": true,
+        "row_orbits": 3,
+        "column_orbits": 3,
+        "block_rows_are_permutations": true
+      },
+      "lot": {
+        "full_objective": 0.6862513240262504,
+        "reduced_objective": 0.6862513240262504,
+        "objective_abs_error": 0.0,
+        "row_marginal_max_error": 0.0,
+        "column_marginal_max_error": 0.0,
+        "full_solver_seconds": 0.18639391590841115,
+        "reduced_solver_seconds": 0.0004198069218546152
+      },
+      "erot": {
+        "full_objective": -0.048178100947584124,
+        "reduced_objective": -0.048178100947584124,
+        "objective_abs_error": 0.0,
+        "plan_fro_error": 3.985256503119799e-17,
+        "row_marginal_max_error": 2.6020852139652106e-18,
+        "column_marginal_max_error": 6.938893903907228e-18,
+        "full_iterations": 10,
+        "full_solver_seconds": 0.0005217380821704865,
+        "reduced_solver_seconds": 0.0004270209465175867
+      },
+      "complexity": {
+        "full_solver_variables": 32400,
+        "reduced_solver_variables": 9,
+        "variable_reduction_factor": 3600.0
+      }
+    }
+  ],
+  "claim_1": {
+    "all_orbit_partitions_exact": true,
+    "all_block_algebras_recovered": true
+  },
+  "claim_2": {
+    "max_lot_objective_error": 2.220446049250313e-16,
+    "max_erot_objective_error": 3.930189507173054e-14,
+    "max_erot_plan_fro_error": 2.323188247580494e-14,
+    "variable_reduction_factors": {
+      "Z": 49.0,
+      "D": 64.0,
+      "T": 144.0,
+      "O": 576.0,
+      "I": 3600.0
+    }
+  },
+  "claim_3": {
+    "group_families": [
+      "Z",
+      "D",
+      "T",
+      "O",
+      "I"
+    ],
+    "nonabelian_families": [
+      "D",
+      "T",
+      "O",
+      "I"
+    ],
+    "all_exact": true
+  },
+  "negative_controls": {
+    "point_perturbation_rejected": true,
+    "random_cost_rejected": true,
+    "noninvariant_marginal_detected": true,
+    "noninvariant_marginal_violation": 0.0008741258741258758
+  }
+}

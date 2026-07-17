@@ -1,0 +1,12 @@
+{
+  "space_id": "DineshAI/C4JJrPSwpy",
+  "emoji": "🎯",
+  "created_at": "2026-07-17T04:23:16+00:00",
+  "paper": {"openreview_id": "C4JJrPSwpy"},
+  "tags": ["icml2026-repro", "paper-C4JJrPSwpy"],
+  "autosync": true,
+  "private": false,
+  "title": "Repro - SG-ROT Symmetry Optimal Transport",
+  "last_page": "conclusion",
+  "local_dashboards": {}
+}
