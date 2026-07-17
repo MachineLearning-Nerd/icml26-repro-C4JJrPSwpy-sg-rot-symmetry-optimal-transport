@@ -3,6 +3,9 @@
 **Session:** autoloop. **Last updated:** 2026-07-17. **State:** locally complete;
 publication queued.
 
+Public GitHub: `MachineLearning-Nerd/icml26-repro-C4JJrPSwpy-sg-rot-symmetry-optimal-transport`
+(initial evidence commit `7f1e85f`).
+
 ## Evidence
 
 - Exact orbit recovery from independently shuffled source/target cost matrices:
@@ -16,4 +19,6 @@ publication queued.
 
 ## Next
 
-Build Trackio and public GitHub package. HF publication remains quota-queued.
+Trackio and public GitHub are complete. Publish `DineshAI/C4JJrPSwpy` after the
+daily Space quota resets (latest attempt: HTTP 429, about 22h remaining), then
+verify tags/artifacts and request verdict.

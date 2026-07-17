@@ -3,9 +3,14 @@
   "title": "Repro - SG-ROT Symmetry Optimal Transport",
   "emoji": "🎯",
   "space_id": "DineshAI/C4JJrPSwpy",
-  "paper": null,
-  "tags": [],
-  "updated_at": "2026-07-17T04:23:31+00:00",
+  "paper": {
+    "openreview_id": "C4JJrPSwpy"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-C4JJrPSwpy"
+  ],
+  "updated_at": "2026-07-17T04:24:15+00:00",
   "root": {
     "slug": "index",
     "title": "Repro - SG-ROT Symmetry Optimal Transport",
@@ -50,5 +55,5 @@
     ]
   },
   "agent_view_tokens": 1119,
-  "revision": "1784262211869789069"
+  "revision": "1784262255664536157"
 }
