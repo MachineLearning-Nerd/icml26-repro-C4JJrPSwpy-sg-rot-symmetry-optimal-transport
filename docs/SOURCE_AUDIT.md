@@ -18,14 +18,18 @@ exact `|G|^2` reduction. No transport states or constraints are sampled.
 
 ## Claim 3 priority audit
 
-The literal challenge wording is broader than the paper's defensible narrower
-novelty. Takeda et al., *Optimal Transport with Cyclic Symmetry* (arXiv
-2311.13147, first posted 2023-11-22; AAAI 2024), predates SG-ROT and supplies
-systematic finite-group-symmetry algorithms for LOT and EROT, reduces the number
-of optimization variables, and preserves the original optimum. Because cyclic
+The challenge-provided wording recorded in the archived official verdict
+snapshot is broader than SG-ROT's narrower contribution statement. Takeda et
+al., *Optimal Transport with Cyclic Symmetry* (arXiv 2311.13147, first posted
+2023-11-22; AAAI 2024), predates SG-ROT and supplies systematic
+finite-group-symmetry algorithms for LOT and EROT, reduces the number of
+optimization variables, and preserves the original optimum. Because cyclic
 groups are finite groups, this contradicts the literal “first to systematically
 incorporate finite group symmetries into optimal transport” wording.
 
-The audit does not claim that Takeda et al. handle arbitrary finite groups,
-non-abelian rotational groups, unknown group actions, or automatic orbit
-recovery. Those narrower SG-ROT contributions remain outside the falsification.
+The cyclic prior work does not evaluate or refute SG-ROT's narrower
+arbitrary-finite-group and automatic-orbit-recovery contribution. This audit
+does not establish that narrower contribution's novelty. The standard-library
+evaluator applies deterministic criteria to a curated registry and verifies
+artifact hashes; independent quotation verification against the archived PDF is
+documented separately in the campaign work report.

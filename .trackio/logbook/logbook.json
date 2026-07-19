@@ -10,7 +10,7 @@
     "icml2026-repro",
     "paper-C4JJrPSwpy"
   ],
-  "updated_at": "2026-07-17T04:24:15+00:00",
+  "updated_at": "2026-07-19T07:28:22+00:00",
   "root": {
     "slug": "index",
     "title": "Repro - SG-ROT Symmetry Optimal Transport",
@@ -30,7 +30,7 @@
       },
       {
         "slug": "claim-3-general-finite-groups",
-        "title": "Claim 3 - General finite groups",
+        "title": "Claim 3 — Priority claim audit",
         "file": "pages/claim-3-general-finite-groups/page.md",
         "children": []
       },
@@ -54,6 +54,6 @@
       }
     ]
   },
-  "agent_view_tokens": 1119,
-  "revision": "1784262255664536157"
+  "agent_view_tokens": 2329,
+  "revision": "1784446102344425000"
 }

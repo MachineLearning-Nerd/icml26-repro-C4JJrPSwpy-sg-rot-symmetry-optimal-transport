@@ -68,7 +68,7 @@ def test_qualifying_prior_work_meets_every_literal_criterion():
 def test_narrower_claim_is_not_refuted_or_established():
     result = evaluate_priority_claim(load_registry(REGISTRY))
     assert result["narrower_claim_not_refuted"] is True
-    assert "narrower_novelty_preserved" not in result
+    assert all("novelty" not in key for key in result)
     markdown = render_markdown(result)
     assert "does not evaluate or refute" in markdown
     assert "novelty is preserved" not in markdown

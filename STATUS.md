@@ -15,12 +15,13 @@ Public GitHub: `MachineLearning-Nerd/icml26-repro-C4JJrPSwpy-sg-rot-symmetry-opt
   ≤`3.94e-14`; EROT plan error ≤`2.33e-14`.
 - Exact solver-variable reductions: 49× (`Z7`), 64× (`D8`), 144× (`T`),
   576× (`O`), and 3,600× (`I`).
-- 20/20 existing SG-ROT checks plus 11/11 Claim 3 audit checks pass
-  (31/31 total), along with three symmetry-breaking controls.
-- Claim 3 local assessment: literal priority wording falsified by primary-source
-  pre-2026 cyclic-symmetry OT work.
-- Narrower arbitrary-finite-group and automatic-orbit-recovery novelty is not
-  disputed.
+- 20/20 existing SG-ROT checks plus 30/30 Claim 3 audit checks pass
+  (50/50 total), along with three symmetry-breaking controls.
+- Claim 3 local assessment: literal challenge-provided priority wording
+  falsified by curated primary-source evidence with verified artifact hashes.
+- The cyclic prior work does not evaluate or refute SG-ROT's narrower
+  arbitrary-finite-group and automatic-orbit-recovery contribution; this audit
+  does not establish that narrower contribution's novelty.
 - Official Claim 3 verdict remains unchanged until a fresh public verdict is
   recorded.
 

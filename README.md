@@ -27,6 +27,8 @@ python repro/src/audit_claim3_priority.py
 pytest -q repro/tests/test_claim3_priority.py
 ```
 
-The deterministic audit finds qualifying pre-2026 prior work for the literal
-broad priority claim while preserving SG-ROT's narrower arbitrary-group and
-automatic-orbit-recovery novelty.
+The deterministic criteria evaluator checks a curated primary-source registry
+against cryptographically verified PDF and official-verdict artifacts. It finds
+qualifying pre-2026 prior work for the literal challenge-provided priority claim.
+The cyclic prior work does not evaluate or refute SG-ROT's narrower
+arbitrary-finite-group and automatic-orbit-recovery contribution.
