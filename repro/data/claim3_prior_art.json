@@ -7,6 +7,23 @@
     "url": "https://openreview.net/forum?id=C4JJrPSwpy",
     "narrower_contribution": "arbitrary finite groups, including non-abelian groups, with orbit recovery from the cost matrix"
   },
+  "provenance": {
+    "challenge_verdict_snapshot": {
+      "path": "repro/evidence/claim3/official_verdict_record.json",
+      "sha256": "4efd270cd8dbcea82ecfe1e6865d3d127fba838733a35a200e2f460268c5862a",
+      "source_url": "https://huggingface.co/datasets/ICML-2026-agent-repro/verdicts/resolve/main/verdicts.json",
+      "space_id": "DineshAI/C4JJrPSwpy",
+      "expected_space_sha": "4e30b30a0803ed3f0fbca9470ff6c7967d691f36",
+      "expected_judged_at": "2026-07-17T16:31:11+00:00",
+      "claim_number": 3
+    },
+    "prior_paper_pdf": {
+      "path": "repro/evidence/claim3/2311.13147v1.pdf",
+      "sha256": "0154fd26b767f339aa3b0935fc5c190cda3e7a57a117fb64ef597d5a92ec405b",
+      "source_url": "https://arxiv.org/pdf/2311.13147",
+      "version": "v1"
+    }
+  },
   "prior_works": [
     {
       "id": "takeda-2024-cyclic-ot",
@@ -31,12 +48,41 @@
         "preserves_original_optimum": true
       },
       "quotes": [
-        "We propose novel fast algorithms for optimal transport (OT) utilizing a cyclic symmetry structure of input data.",
-        "Our main idea is to reduce OT to a small optimization problem that has significantly fewer variables by utilizing cyclic symmetry and various optimization techniques.",
-        "As a result, our algorithms obtain the optimal solution and the objective function value of the original OT faster than solving the original OT directly.",
-        "In this paper, our focus is on two crucial OT formulations: the linear programming OT (LOT) and the strongly convex-regularized OT, which includes the well-known entropy-regularized OT (EROT)."
+        {
+          "text": "We propose novel fast algorithms for optimal transport (OT) utilizing a cyclic symmetry structure of input data.",
+          "location": {
+            "page": 1,
+            "section": "Abstract",
+            "locator": "sentence 1"
+          }
+        },
+        {
+          "text": "Our main idea is to reduce OT to a small optimization problem that has significantly fewer variables by utilizing cyclic symmetry and various optimization techniques.",
+          "location": {
+            "page": 1,
+            "section": "Abstract",
+            "locator": "sentence 4"
+          }
+        },
+        {
+          "text": "As a result, our algorithms obtain the optimal solution and the objective function value of the original OT faster than solving the original OT directly.",
+          "location": {
+            "page": 1,
+            "section": "Abstract",
+            "locator": "sentence 6"
+          }
+        },
+        {
+          "text": "In this paper, our focus is on two crucial OT formulations: the linear programming OT (LOT) and the strongly convex-regularized OT, which includes the well-known entropy-regularized OT (EROT).",
+          "location": {
+            "page": 1,
+            "section": "Abstract",
+            "locator": "sentences 7-8"
+          }
+        }
       ],
-      "scope_note": "This prior work is limited to cyclic symmetry. It refutes the literal broad first-use claim but does not refute narrower novelty for arbitrary finite groups or automatic orbit recovery."
+      "narrower_claim_evaluated": false,
+      "scope_note": "This prior work is limited to cyclic symmetry. It refutes the literal broad first-use claim but does not evaluate or refute SG-ROT's narrower arbitrary-finite-group and automatic-orbit-recovery contribution."
     }
   ]
 }

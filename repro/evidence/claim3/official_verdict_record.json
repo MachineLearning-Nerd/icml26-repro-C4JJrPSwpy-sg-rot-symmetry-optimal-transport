@@ -1,0 +1,31 @@
+{
+  "record": {
+    "claims": [
+      {
+        "claim": "Algorithm recovers orbit decomposition and associated algebraic structure from cost matrix without requiring prior knowledge of the group.",
+        "evidence": "The `recover_orbits` function recovers orbit partitions purely from sorted cost-matrix row signatures (no group knowledge), and exact partition matches are reported true for both rows and columns across all five group families (Z7, D8, T12, O24, I60) on shuffled cost matrices. Block-row permutation algebra is verified via `block_rows_are_permutations: true` for all groups, and negative controls confirm perturbations and random costs are rejected.",
+        "verdict": "verified"
+      },
+      {
+        "claim": "Reduction preserves optimality while achieving significant computational complexity drop for linear OT and entropy-regularized OT.",
+        "evidence": "Reduced LOT objectives match independent full HiGHS LP solutions with max absolute error 2.22e-16 across all groups; reduced EROT objectives and plans match independent full Sinkhorn within 3.93e-14 and Frobenius error 2.33e-14. Variable reduction factors of |G|\u00b2 (49\u00d7 to 3600\u00d7) are concretely reported, confirming the complexity drop.",
+        "verdict": "verified"
+      },
+      {
+        "claim": "Method is the first to systematically incorporate finite group symmetries into optimal transport.",
+        "evidence": "The reproduction demonstrates systematic incorporation across five group families including four non-abelian ones, but the claim's core assertion of being 'first' is a novelty/priority claim that cannot be verified by any reproduction; no literature comparison or prior-art analysis is provided.",
+        "verdict": "inconclusive"
+      }
+    ],
+    "judged_at": "2026-07-17T16:31:11+00:00",
+    "model": "zai-org/GLM-5.2",
+    "orid": "C4JJrPSwpy",
+    "overall": "The logbook provides strong, concrete evidence for Claims 1 and 2: orbit recovery from cost matrices alone is verified across five group families with negative controls, and optimality preservation with |G|\u00b2 variable reduction is confirmed to machine precision against independent full solvers. Claim 3's 'first' priority assertion is inherently unverifiable by reproduction.",
+    "paper_title": "Optimal Transport with Symmetry Groups",
+    "quality": "high",
+    "sha": "4e30b30a0803ed3f0fbca9470ff6c7967d691f36",
+    "space_id": "DineshAI/C4JJrPSwpy"
+  },
+  "source_url": "https://huggingface.co/datasets/ICML-2026-agent-repro/verdicts/resolve/main/verdicts.json",
+  "space_id": "DineshAI/C4JJrPSwpy"
+}
