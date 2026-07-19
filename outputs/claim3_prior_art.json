@@ -1,0 +1,39 @@
+{
+  "claim": "Method is the first to systematically incorporate finite group symmetries into optimal transport.",
+  "claim_publication_date": "2026-04-30",
+  "literal_claim_supported": false,
+  "local_assessment": "falsified_literal_claim",
+  "narrower_novelty_preserved": true,
+  "qualifying_prior_works": [
+    {
+      "authors": [
+        "Shoichiro Takeda",
+        "Yasunori Akagi",
+        "Naoki Marumo",
+        "Kenta Niwa"
+      ],
+      "criteria": {
+        "finite_group_symmetry": true,
+        "optimal_transport": true,
+        "preserves_original_optimum": true,
+        "reduces_problem_size": true,
+        "systematic_algorithm": true
+      },
+      "first_public_date": "2023-11-22",
+      "id": "takeda-2024-cyclic-ot",
+      "peer_reviewed_publication_date": "2024-03-24",
+      "primary_urls": [
+        "https://arxiv.org/abs/2311.13147",
+        "https://ojs.aaai.org/index.php/AAAI/article/view/29444"
+      ],
+      "quotes": [
+        "We propose novel fast algorithms for optimal transport (OT) utilizing a cyclic symmetry structure of input data.",
+        "Our main idea is to reduce OT to a small optimization problem that has significantly fewer variables by utilizing cyclic symmetry and various optimization techniques.",
+        "As a result, our algorithms obtain the optimal solution and the objective function value of the original OT faster than solving the original OT directly.",
+        "In this paper, our focus is on two crucial OT formulations: the linear programming OT (LOT) and the strongly convex-regularized OT, which includes the well-known entropy-regularized OT (EROT)."
+      ],
+      "scope_note": "This prior work is limited to cyclic symmetry. It refutes the literal broad first-use claim but does not refute narrower novelty for arbitrary finite groups or automatic orbit recovery.",
+      "title": "Optimal Transport with Cyclic Symmetry"
+    }
+  ]
+}
