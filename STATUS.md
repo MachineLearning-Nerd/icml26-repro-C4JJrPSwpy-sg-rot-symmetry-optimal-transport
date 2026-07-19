@@ -1,7 +1,7 @@
 # STATUS — SG-ROT (`C4JJrPSwpy`)
 
-**Session:** autoloop. **Last updated:** 2026-07-17. **State:** locally complete;
-publication queued.
+**Session:** perfect-score campaign. **Last updated:** 2026-07-19. **State:**
+Claim 3 repair prepared locally; not yet published.
 
 Public GitHub: `MachineLearning-Nerd/icml26-repro-C4JJrPSwpy-sg-rot-symmetry-optimal-transport`
 (initial evidence commit `7f1e85f`).
@@ -15,10 +15,17 @@ Public GitHub: `MachineLearning-Nerd/icml26-repro-C4JJrPSwpy-sg-rot-symmetry-opt
   ≤`3.94e-14`; EROT plan error ≤`2.33e-14`.
 - Exact solver-variable reductions: 49× (`Z7`), 64× (`D8`), 144× (`T`),
   576× (`O`), and 3,600× (`I`).
-- 20/20 tests and three symmetry-breaking controls pass.
+- 20/20 existing SG-ROT checks plus 11/11 Claim 3 audit checks pass
+  (31/31 total), along with three symmetry-breaking controls.
+- Claim 3 local assessment: literal priority wording falsified by primary-source
+  pre-2026 cyclic-symmetry OT work.
+- Narrower arbitrary-finite-group and automatic-orbit-recovery novelty is not
+  disputed.
+- Official Claim 3 verdict remains unchanged until a fresh public verdict is
+  recorded.
 
 ## Next
 
-Trackio and public GitHub are complete. Publish `DineshAI/C4JJrPSwpy` after the
-daily Space quota resets (latest attempt: HTTP 429, about 22h remaining), then
-verify tags/artifacts and request verdict.
+Independently review the Claim 3 evidence, run the official validation gate,
+publish the scoped update to the existing logbook through a sanctioned repair
+path, and refresh the official verdict dataset.

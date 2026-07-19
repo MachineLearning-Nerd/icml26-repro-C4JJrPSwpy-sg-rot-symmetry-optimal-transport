@@ -19,3 +19,14 @@ pytest -q
 ```
 
 Official code pinned at `8065b3962a2ab3449b39667f1a437914be989eb7`.
+
+### Claim 3 prior-art audit
+
+```bash
+python repro/src/audit_claim3_priority.py
+pytest -q repro/tests/test_claim3_priority.py
+```
+
+The deterministic audit finds qualifying pre-2026 prior work for the literal
+broad priority claim while preserving SG-ROT's narrower arbitrary-group and
+automatic-orbit-recovery novelty.
