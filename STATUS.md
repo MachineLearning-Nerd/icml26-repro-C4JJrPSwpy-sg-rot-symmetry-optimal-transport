@@ -1,7 +1,7 @@
 # STATUS — SG-ROT (`C4JJrPSwpy`)
 
 **Session:** perfect-score campaign. **Last updated:** 2026-07-19. **State:**
-Claim 3 repair PUBLISHED; awaiting re-judge (under_verdict).
+OFFICIAL PERFECT SCORE 6/6 (re-judged 2026-07-19T07:30:45Z at SHA 45e60e18: verified, verified, falsified). CAMPAIGN COMPLETE for this paper.
 
 Public GitHub: `MachineLearning-Nerd/icml26-repro-C4JJrPSwpy-sg-rot-symmetry-optimal-transport`
 (evidence commit `7773bd9`, logbook commit `2f889a4`).
@@ -24,7 +24,8 @@ Space: https://huggingface.co/spaces/DineshAI/C4JJrPSwpy — published SHA
   (30 passed). The audit verifies pinned SHA-256 artifacts (prior-art PDF +
   official verdict snapshot) before evaluating criteria.
 - Conclusion executive summary updated to match (C1+C2 verified, C3 falsified
-  literal wording; narrower arbitrary-finite-group novelty not disputed).
+  literal wording; the cyclic prior work does not evaluate or refute the narrower
+  arbitrary-finite-group and automatic-orbit-recovery contribution).
 - GitHub `blob/main` evidence links verified 200 after push.
 
 ## Publishing notes (reusable)
