@@ -63,7 +63,8 @@ finite coverage is separate from the paper's broad priority wording.
 The local prior-art evaluator records the challenge wording “Method is the
 first to systematically incorporate finite group symmetries into optimal
 transport.” It verifies the archived verdict snapshot and the prior-paper PDF
-by SHA-256, then applies five explicit criteria. *Optimal Transport with Cyclic
+(`repro/evidence/claim3/2311.13147v1.pdf`) by SHA-256, then applies five
+explicit criteria. *Optimal Transport with Cyclic
 Symmetry* by Takeda et al. ([arXiv:2311.13147](https://arxiv.org/abs/2311.13147);
 [AAAI record](https://ojs.aaai.org/index.php/AAAI/article/view/29444)) predates
 the claim paper and qualifies under that literal test. Because a cyclic group

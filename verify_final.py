@@ -98,7 +98,7 @@ def check_docs() -> None:
     for marker in ("main", "master", "orx", "Co-author trailers", "MachineLearning-Nerd"):
         if marker not in branch_audit:
             fail(f"branch audit is missing marker: {marker}")
-    for marker in ("repository-code:", "OpenReview", "Zhang", "Zeng"):
+    for marker in ("repository-code:", "openreview.net", "Zhang", "Zeng"):
         if marker not in citation:
             fail(f"citation file is missing marker: {marker}")
     if "icml26-repro-C4JJrPSwpy" in readme or "icml26-repro-C4JJrPSwpy" in status:
