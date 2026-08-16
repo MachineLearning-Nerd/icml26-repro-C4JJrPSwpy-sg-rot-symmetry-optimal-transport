@@ -1,45 +1,46 @@
-# STATUS — SG-ROT (`C4JJrPSwpy`)
+# Status — icml26-sg-rot-symmetry-optimal-transport
 
-**Session:** perfect-score campaign. **Last updated:** 2026-07-19. **State:**
-OFFICIAL PERFECT SCORE 6/6 (re-judged 2026-07-19T07:30:45Z at SHA 45e60e18: verified, verified, falsified). CAMPAIGN COMPLETE for this paper.
+**Paper:** *Optimal Transport with Symmetry Groups*
+**Authors:** Jiechao Zhang, Huichun Zhang, Jian Sun, and Wei Zeng
+**Sources:** [OpenReview C4JJrPSwpy](https://openreview.net/forum?id=C4JJrPSwpy) ·
+[official implementation](https://github.com/785412985632/SG-ROT-main)
 
-Public GitHub: `MachineLearning-Nerd/icml26-repro-C4JJrPSwpy-sg-rot-symmetry-optimal-transport`
-(evidence commit `7773bd9`, logbook commit `2f889a4`).
-Space: https://huggingface.co/spaces/DineshAI/C4JJrPSwpy — published SHA
-`45e60e180f1aac396ee18e96cba7baf95b520eb5` (prior judged SHA `4e30b30a`, 4/6).
+## Release state
+
+The finite, paper-scoped evidence release is documented and repeatable. The
+final release gate is `verify_final.py`; it checks the target repository URL,
+the single `main` branch, commit attribution, source artifacts, committed
+metrics, and the 50-test focused suite.
 
 ## Evidence
 
-- Claims 1–2: verified at prior judge pass (2 pts each) — unchanged evidence:
-  exact orbit recovery 10/10 across five group families; LOT/EROT reduced-vs-full
-  errors ≤`3.94e-14`; variable reductions 49×–3,600×; 50/50 tests total; three
-  symmetry-breaking negative controls.
-- Claim 3 (priority claim, was inconclusive): literal wording falsified by
-  primary-source prior art *Optimal Transport with Cyclic Symmetry* (arXiv
-  2311.13147, 2023-11-22; AAAI 2024). Cyclic group ⊂ finite groups; systematic
-  LOT+EROT algorithms; problem-size reduction; optimum preserved.
-- Executed evidence now ON the Claim 3 page: `trackio logbook run` cells for
-  `python repro/src/audit_claim3_priority.py` (exit 0, stdout shows
-  `falsified_literal_claim`) and `pytest repro/tests/test_claim3_priority.py -q`
-  (30 passed). The audit verifies pinned SHA-256 artifacts (prior-art PDF +
-  official verdict snapshot) before evaluating criteria.
-- Conclusion executive summary updated to match (C1+C2 verified, C3 falsified
-  literal wording; the cyclic prior work does not evaluate or refute the narrower
-  arbitrary-finite-group and automatic-orbit-recovery contribution).
-- GitHub `blob/main` evidence links verified 200 after push.
+- Orbit partitions and block algebras are recovered exactly for `Z7`, `D8`,
+  `T12`, `O24`, and `I60` from shuffled cost matrices.
+- Official reduced LOT and EROT results agree with independent full solvers;
+  committed maximum errors are `2.22e-16`, `3.94e-14`, and `2.33e-14` for LOT
+  objective, EROT objective, and EROT plan norm respectively.
+- Solver-variable reductions are exactly `49x`, `64x`, `144x`, `576x`, and
+  `3600x` for the five families.
+- Three symmetry-breaking controls detect point, cost, and marginal violations.
+- The claim-3 audit verifies its local artifacts by SHA-256 and classifies the
+  literal broad priority wording as `falsified_literal_claim` because of
+  Takeda et al.'s earlier cyclic-symmetry OT work. It does not establish or
+  disprove the narrower arbitrary-finite-group novelty claim.
 
-## Publishing notes (reusable)
+## Explicit limits
 
-- HF space-creation rate limit (20/day) exhausted → `trackio logbook sync`
-  fails SILENTLY (`_push` → `create_repo` 429s; worker swallows it).
-  Workaround: `~/.local/share/uv/tools/trackio/bin/python` +
-  `lb.write_site_files` + `HfApi.upload_folder` directly (skips create_repo).
-- `trackio logbook run --page "Claim 3 — Priority claim audit"` slugified to a
-  NEW page (canonical slug is `claim-3-general-finite-groups`); cells merged
-  manually into the canonical page.md, stray page removed from logbook.json.
+- Finite numerical checks do not independently prove the paper's universal
+  orbit-recovery, optimum-preservation, or complexity theorems.
+- The release tests the five implemented group families and small exact
+  instances; it does not reproduce every scale, figure, or application result.
+- External image/molecular data and large GPU experiments are
+  `NOT_REPRODUCED`.
+- Prior-art classification is limited to the curated, artifact-pinned registry
+  in [`repro/data/claim3_prior_art.json`](repro/data/claim3_prior_art.json).
 
-## Next
+## Provenance
 
-Poll the official verdict dataset for a re-judge of SHA `45e60e18`. If Claim 3
-scores 2 (falsified), record 6/6 in COORDINATION.md. If still inconclusive,
-this was attempt 2 of 3 for Claim 3.
+The official source snapshot is recorded as
+`785412985632/SG-ROT-main@8065b3962a2ab3449b39667f1a437914be989eb7` in the
+source manifest. Independent paths and evidence boundaries are in
+[`CLAIM_EVIDENCE.md`](CLAIM_EVIDENCE.md) and [`docs/SOURCE_AUDIT.md`](docs/SOURCE_AUDIT.md).

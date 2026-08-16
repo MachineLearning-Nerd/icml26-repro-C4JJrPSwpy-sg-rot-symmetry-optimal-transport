@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the original paper and this independent evidence audit."
+type: software
+title: "icml26-sg-rot-symmetry-optimal-transport: Evidence audit for Optimal Transport with Symmetry Groups"
+version: "1.0.0"
+authors:
+  - family-names: "MachineLearning-Nerd"
+    given-names: ""
+    email: "MachineLearning-Nerd@users.noreply.github.com"
+repository-code: "https://github.com/MachineLearning-Nerd/icml26-sg-rot-symmetry-optimal-transport"
+url: "https://github.com/MachineLearning-Nerd/icml26-sg-rot-symmetry-optimal-transport"
+date-released: 2026-08-16
+keywords:
+  - optimal transport
+  - symmetry groups
+  - reproducibility
+  - finite groups
+preferred-citation:
+  type: article
+  title: "Optimal Transport with Symmetry Groups"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Jiechao"
+    - family-names: "Zhang"
+      given-names: "Huichun"
+    - family-names: "Sun"
+      given-names: "Jian"
+    - family-names: "Zeng"
+      given-names: "Wei"
+  year: 2026
+  url: "https://openreview.net/forum?id=C4JJrPSwpy"
